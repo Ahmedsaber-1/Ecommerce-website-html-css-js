@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Reda Store</title>
+
+    <link rel="icon" href="img/icon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top_header">
+        <div class="container">
+          <a href="index.html" class="logo"> <img src="img/logo.png" alt="" /></a>
+
+          <form action="" class="search_box">
+            <div class="select_box">
+              <select id="category" name="category">
+                <option value="All Categories">All Categories</option>
+                <option value="Electronics & Digital">Electronics & Digital</option>
+                <option value="Phones & Tablet">Phones & Tablet</option>
+                <option value="Fashion & Clothings">Fashion & Clothings</option>
+                <option value="Telivsion & Monitor">Telivsion & Monitor</option>
+                <option value="Jewelry & Watches">Jewelry & Watches</option>
+                <option value="Washing Machine">Washing Machine</option>
+                <option value="Toys & Hobbies">Toys & Hobbies</option>
+              </select>
+            </div>
+
+            <input
+              type="text"
+              name="search"
+              id="search"
+              placeholder="Search for Products"
+              required
+            />
+
+            <button type="submit">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+
+          <div class="login_signup btns">
+            <a href="login.html" class="btn"
+              >Login <i class="fa-solid fa-right-to-bracket"></i
+            ></a>
+            <a href="signup.html" class="btn"
+              >Sign UP <i class="fa-solid fa-user-plus"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom_header">
+        <div class="container">
+          <nav class="nav">
+            <ul class="nav_links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#about">About</a></li>
+              <li><a href="index.html#accesories">Accesories</a></li>
+              <li><a href="index.html#blog">Blog</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <section class="auth_section">
+      <div class="container">
+        <div class="auth_card">
+          <h1>Login to your account</h1>
+          <p>Welcome back! Please enter your details.</p>
+
+          <form class="auth_form" action="">
+            <div class="form_group">
+              <label for="login_email">Email Address *</label>
+              <input type="email" id="login_email" name="login_email" required />
+            </div>
+
+            <div class="form_group">
+              <label for="login_password">Password *</label>
+              <input
+                type="password"
+                id="login_password"
+                name="login_password"
+                required
+              />
+            </div>
+
+            <div class="auth_row">
+              <label>
+                <input type="checkbox" name="remember_me" />
+                Remember me
+              </label>
+              <a href="#">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn auth_btn">Login</button>
+          </form>
+
+          <p class="auth_switch">
+            Don't have an account? <a href="signup.html">Create one</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="big_row">
+          <a href="index.html" class="logo">
+            <img class="logo_footer" src="img/white_logo.png" alt="" />
+          </a>
+          <p>
+            Shop smarter with trusted products, quick support, and secure online
+            checkout.
+          </p>
+          <div class="icons_footer">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="row">
+          <h4>Quick Access</h4>
+          <div class="links">
+            <a href="index.html"><i class="fa-solid fa-caret-right"></i> Home</a>
+            <a href="index.html#about"
+              ><i class="fa-solid fa-caret-right"></i> About</a
+            >
+            <a href="index.html#contact"
+              ><i class="fa-solid fa-caret-right"></i> Contact</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

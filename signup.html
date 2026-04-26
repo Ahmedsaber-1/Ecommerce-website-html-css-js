@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up | Reda Store</title>
+
+    <link rel="icon" href="img/icon.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top_header">
+        <div class="container">
+          <a href="index.html" class="logo"> <img src="img/logo.png" alt="" /></a>
+
+          <form action="" class="search_box">
+            <div class="select_box">
+              <select id="category" name="category">
+                <option value="All Categories">All Categories</option>
+                <option value="Electronics & Digital">Electronics & Digital</option>
+                <option value="Phones & Tablet">Phones & Tablet</option>
+                <option value="Fashion & Clothings">Fashion & Clothings</option>
+                <option value="Telivsion & Monitor">Telivsion & Monitor</option>
+                <option value="Jewelry & Watches">Jewelry & Watches</option>
+                <option value="Washing Machine">Washing Machine</option>
+                <option value="Toys & Hobbies">Toys & Hobbies</option>
+              </select>
+            </div>
+
+            <input
+              type="text"
+              name="search"
+              id="search"
+              placeholder="Search for Products"
+              required
+            />
+
+            <button type="submit">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+
+          <div class="login_signup btns">
+            <a href="login.html" class="btn"
+              >Login <i class="fa-solid fa-right-to-bracket"></i
+            ></a>
+            <a href="signup.html" class="btn"
+              >Sign UP <i class="fa-solid fa-user-plus"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom_header">
+        <div class="container">
+          <nav class="nav">
+            <ul class="nav_links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="index.html#about">About</a></li>
+              <li><a href="index.html#accesories">Accesories</a></li>
+              <li><a href="index.html#blog">Blog</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <section class="auth_section">
+      <div class="container">
+        <div class="auth_card">
+          <h1>Create your account</h1>
+          <p>Start shopping with personalized deals and faster checkout.</p>
+
+          <form class="auth_form" action="">
+            <div class="form_group">
+              <label for="first_name">First Name *</label>
+              <input type="text" id="first_name" name="first_name" required />
+            </div>
+
+            <div class="form_group">
+              <label for="last_name">Last Name *</label>
+              <input type="text" id="last_name" name="last_name" required />
+            </div>
+
+            <div class="form_group">
+              <label for="signup_email">Email Address *</label>
+              <input type="email" id="signup_email" name="signup_email" required />
+            </div>
+
+            <div class="form_group">
+              <label for="signup_password">Password *</label>
+              <input
+                type="password"
+                id="signup_password"
+                name="signup_password"
+                minlength="6"
+                required
+              />
+            </div>
+
+            <div class="form_group">
+              <label for="confirm_password">Confirm Password *</label>
+              <input
+                type="password"
+                id="confirm_password"
+                name="confirm_password"
+                minlength="6"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn auth_btn">Create Account</button>
+          </form>
+
+          <p class="auth_switch">
+            Already have an account? <a href="login.html">Login</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="big_row">
+          <a href="index.html" class="logo">
+            <img class="logo_footer" src="img/white_logo.png" alt="" />
+          </a>
+          <p>
+            Shop smarter with trusted products, quick support, and secure online
+            checkout.
+          </p>
+          <div class="icons_footer">
+            <a href="#"><i class="fa-solid fa-phone"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="row">
+          <h4>Quick Access</h4>
+          <div class="links">
+            <a href="index.html"><i class="fa-solid fa-caret-right"></i> Home</a>
+            <a href="index.html#about"
+              ><i class="fa-solid fa-caret-right"></i> About</a
+            >
+            <a href="index.html#contact"
+              ><i class="fa-solid fa-caret-right"></i> Contact</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
